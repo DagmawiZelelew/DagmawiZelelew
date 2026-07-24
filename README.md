@@ -8,18 +8,17 @@
 
 ## Skills
 - Python
+- C++
 - Git & GitHub
 - HTML & CSS
 - Cybersecurity Fundamentals
 
 ## Current Projects
 - On progress
-  
-## Learning Goals
-- Master Full Stack development
-- Learn Ethical Hacking
-- Build Real-World Projects
 
 ## Contact
-- Email: dagipeacu@example.com
+- Email: dagipeacu@gmail.com
+- Linked-in:www.linkedin.com/in/dagmawizelelew
+
+
 
