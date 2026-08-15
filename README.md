@@ -1,7 +1,7 @@
 # <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> Hi, I'm Dagmawi Zelelew
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&pause=1000&color=00F7FF&center=true&vCenter=true&width=800&lines=Aspiring+Full+Stack+Developer;Cybersecurity+Enthusiast;AI+Explorer;Building+Projects+Every+Day;Always+Learning+Something+New!; Open+to+Opportunities;" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&pause=1000&color=00F7FF&center=true&vCenter=true&width=800&lines=Aspiring+Full+Stack+Developer;Cybersecurity+Enthusiast;AI+Explorer;Building+Projects+Every+Day;Always+Learning+Something+New!;Open+to+Opportunities;" alt="Typing SVG" />
 </p>
 
 ---
